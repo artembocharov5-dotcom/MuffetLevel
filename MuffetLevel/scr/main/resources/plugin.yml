@@ -1,0 +1,9 @@
+name: MuffetLevel
+version: 1.0
+main: ru.muffetcraft.muffetlevel.MuffetLevel
+api-version: '26.3'
+commands:
+  level:
+    description: Посмотреть свой уровень активности
+    aliases: [lvl]
+    usage: /level [set <игрок> <уровень>]
